@@ -1,13 +1,11 @@
-# DartWorks
+<p align="center">
+  <img src="logo.jpg" width="128" alt="" />
+</p>
 
-Open-source **Flutter developer infrastructure** (`*works` modules).
+### DartWorks
 
-## Repositories
+Open-source Flutter infrastructure for design systems.
 
-| Repo | Description |
-| --- | --- |
-| [**storyworks**](https://github.com/DartWorks/storyworks) | Theme and catalog foundations for Flutter |
+**[Storyworks](https://github.com/DartWorks/storyworks)** — theme tokens and a component workbench you wire into your own app.
 
-More modules (testworks, shipworks) will get their own repos when they exist.
-
-Private host apps stay on your personal GitHub account.
+Other `*works` repos will show up here when they ship. One tool, one repository.
